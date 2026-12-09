@@ -154,11 +154,10 @@ If you use CAVER in your research, please cite:
 
 ```bibtex
 @inproceedings{deng2024caver,
-  author    = {Haotian Deng and Yuan Yang and Menghao Zhang and Mingwei Xu},
-  title     = {{POSTER}: {CAVER}: Enhancing {RDMA} Load Balancing by Hunting Less-Congested Paths},
-  booktitle = {Proceedings of the ACM SIGCOMM 2024 Conference: Posters and Demos},
-  pages     = {39--41},
-  year      = {2024},
+  author    = {Haotian Deng and Jue Zhang and Yuan Yang and  and Mingwei Xu},
+  title     = {CAVER: Enhancing RDMA Load Balancing by Hunting Less-Congested Paths},
+  booktitle = {Proceedings of the 2026 ACM SIGOPS Annual Technical Conference (ATC 2026)},
+  year      = {2026},
   doi       = {10.1145/3672202.3673729}
 }
 ```
