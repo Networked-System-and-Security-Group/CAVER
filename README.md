@@ -154,7 +154,7 @@ If you use CAVER in your research, please cite:
 
 ```bibtex
 @inproceedings{deng2024caver,
-  author    = {Haotian Deng and Jue Zhang and Yuan Yang and  and Mingwei Xu},
+  author    = {Haotian Deng and Jue Zhang and Menghao Zhang and Yuan Yang and Xiao Li and Junhao Dong and Yi Liu and Mingwei Xu},
   title     = {CAVER: Enhancing RDMA Load Balancing by Hunting Less-Congested Paths},
   booktitle = {Proceedings of the 2026 ACM SIGOPS Annual Technical Conference (ATC 2026)},
   year      = {2026},
